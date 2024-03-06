@@ -5,3 +5,4 @@ Repositorio para crear un ERP desde 0
 ## Juanba - Usuarios
 ## Abel - Empleados
 ## Brayan - Clientes
+## Sebas - Productos / Servicios
