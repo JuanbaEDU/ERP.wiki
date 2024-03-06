@@ -3,6 +3,7 @@ Repositorio para crear un ERP desde 0
 
 # Colaboradores
 ## Juanba - Usuarios
+## Abel - Nominas
 
 ### Campos
 * id
