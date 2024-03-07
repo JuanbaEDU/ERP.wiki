@@ -18,5 +18,5 @@ GET - /employees/:id
 ## Eliminar un empleado
 DELETE - /employee
 
-## Crear un empleados
-POST - /employees
+## Crear un empleado
+POST - /employee
